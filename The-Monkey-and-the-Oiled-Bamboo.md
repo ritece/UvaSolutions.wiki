@@ -1,6 +1,6 @@
-The problem gives an increasing array of numbers, which is height of a rung in the given ladder. Your goal is to reach the last rung of the ladder. You cannot skip any rung on your way upwards.
+The problem gives an increasing array of numbers, which is the corresponding height of a rung in the given ladder. Your goal is to reach the last rung of the ladder. You cannot skip any rung on your way upwards.
 
-You have current strength of 'k'. The importance of your strength is that it allows you to climb a height of at most 'k' units. If you climb exactly 'k' units , then you strength decreases by 1 unit.
+You have current strength of 'k'. The importance of your strength is that it allows you to climb a height of at most 'k' units. If you climb exactly 'k' units , then your strength decreases by 1 unit.
 
 This problem can be solved with the binary search approach. Suppose if you can climb with current strength , k', then you can climb with all strength k'' such that, k''>k'.
 
